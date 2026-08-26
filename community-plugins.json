@@ -11250,10 +11250,10 @@
   },
   {
     "id": "header-adjuster",
-    "name": "Header Adjuster",
+    "name": "Heading Adjuster",
     "author": "netajam",
-    "description": "Easily adjust header levels in Markdown documents by increasing or decreasing their levels.",
-    "repo": "netajam/header-adjuster"
+    "description": "Increase or decrease Markdown heading levels across a whole note, a selection, a given line range, or just the current line.",
+    "repo": "netajam/heading-adjuster"
   },
   {
     "id": "note-promixity",
